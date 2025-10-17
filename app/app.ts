@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { TooltipService } from './tooltip.service';
 
 @Component({
   selector: 'my-app',
@@ -6,6 +7,7 @@ import { Component } from '@angular/core';
   templateUrl: 'app.html',
 })
 export class MyApp {
+  constructor(private tooltipService: TooltipService) {}
   dataSource: any[] = [
     { firstName: 'John', lastName: 'Doe', age: 30 },
     { firstName: 'Mary', lastName: 'Smith', age: 35 },
