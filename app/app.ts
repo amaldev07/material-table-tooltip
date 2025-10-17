@@ -17,8 +17,5 @@ export class MyApp {
   getTooltip(column, row) {
     return column + ' - ' + row[column];
   }
-  getData(key) {
-    let map = { firstName: 'ABC', lastName: 'XYZ' };
-    return map[key];
-  }
+  
 }
