@@ -17,5 +17,8 @@ export class MyApp {
   getTooltip(column, row) {
     return column + ' - ' + row[column];
   }
+  getData(key){
+    return this.tooltipService.getData(key);
+  }
   
 }

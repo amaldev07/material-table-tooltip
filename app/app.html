@@ -3,7 +3,7 @@
   <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
   <ng-container *ngFor="let column of displayedColumns">
     <ng-container [matColumnDef]="column">
-      <th mat-header-cell *matHeaderCellDef [matTooltip]="tooltipService.getData(column)">
+      <th mat-header-cell *matHeaderCellDef [matTooltip]="getData(column)">
         {{ column }}
       </th>
       <td mat-cell *matCellDef="let row" [matTooltip]="getTooltip(column, row)">
